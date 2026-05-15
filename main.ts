@@ -4,7 +4,7 @@ import { serveFile } from "jsr:@std/http/file-server";
 
 Deno.serve((req: Request) => {
     return serveFile(req, "./index.html");
-});
+
 declare const Deno: any;
 
 const PSK = "jokebater10j";
